@@ -1,10 +1,13 @@
 AI Website Development using Lovable AI
 Project Title: Krishna Priya Server Stores – AI Generated Business Website
 Project Link: https://id-preview--b0320659-4aad-4e15-adf5-e45b590edf15.lovable.app
+
 Project Overview
 This project is a modern business website created using Lovable AI. It demonstrates AI-assisted website development using prompt engineering and modern frontend technologies.
+
 Objective
 Build a responsive business website using AI, learn prompt engineering, deploy and publish online, and showcase the project on GitHub.
+
 Tools Used
 Lovable AI, GitHub, HTML5, CSS3, JavaScript, React, TypeScript, Vite, Tailwind CSS.
 Services
